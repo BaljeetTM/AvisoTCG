@@ -2,10 +2,18 @@
  "url": "https://www.santogames.cl/catalogo/preventas-pokemon-tcg",
  "metodo": "jumpseller",
  "productos": {
+  "https://www.santogames.cl/pokemon-flowing-fists-elite-trainer-box-case-x10-en": {
+   "nombre": "Pokémon Flowing Fists Elite Trainer Box Case x10 EN",
+   "url": "https://www.santogames.cl/pokemon-flowing-fists-elite-trainer-box-case-x10-en",
+   "precio": 608,
+   "precio_antes": 676,
+   "agotado": false,
+   "sku": "PKM-ME07-ETB-EN-CASE10"
+  },
   "https://www.santogames.cl/pokemon-tcg-flowing-fists-booster-bundle-espanol": {
    "nombre": "Pokémon TCG: Flowing Fists – Booster Bundle (Español)",
    "url": "https://www.santogames.cl/pokemon-tcg-flowing-fists-booster-bundle-espanol",
-   "precio": 29,
+   "precio": 28,
    "precio_antes": 31,
    "agotado": false,
    "sku": "PKM-FLO-BB06-EN"
@@ -29,7 +37,7 @@
   "https://www.santogames.cl/pokemon-tcg-flowing-fists-booster-box-ingles": {
    "nombre": "Pokémon TCG: Flowing Fists Booster Box Inglés",
    "url": "https://www.santogames.cl/pokemon-tcg-flowing-fists-booster-box-ingles",
-   "precio": 203,
+   "precio": 202,
    "precio_antes": 212,
    "agotado": false,
    "sku": "POK1010728110"
@@ -53,7 +61,7 @@
   "https://www.santogames.cl/pokemon-flowing-fists-elite-trainer-box-espanol": {
    "nombre": "Pokémon Flowing Fists Elite Trainer Box Español",
    "url": "https://www.santogames.cl/pokemon-flowing-fists-elite-trainer-box-espanol",
-   "precio": 58,
+   "precio": 57,
    "precio_antes": 62,
    "agotado": false,
    "sku": "PKM-FLO-ETB-ES"
@@ -65,6 +73,14 @@
    "precio_antes": 67,
    "agotado": false,
    "sku": "PKM-FLO-ETB-EN"
+  },
+  "https://www.santogames.cl/pokemon-tcg-pokemon-day-2027-collection": {
+   "nombre": "Pokémon TCG – Pokémon Day 2027 Collection",
+   "url": "https://www.santogames.cl/pokemon-tcg-pokemon-day-2027-collection",
+   "precio": 22,
+   "precio_antes": 24,
+   "agotado": true,
+   "sku": "10-10731-108"
   },
   "https://www.santogames.cl/pokemon-tcg-valentines-box-2027-preventa-proximamente": {
    "nombre": "Pokémon TCG: Valentine's Box 2027 (PREVENTA PRÓXIMAMENTE)",
