@@ -5,7 +5,7 @@
   "https://www.santogames.cl/pokemon-tcg-flowing-fists-booster-bundle-case-x25-en": {
    "nombre": "Pokémon TCG Flowing Fists Booster Bundle Case x25 [EN]",
    "url": "https://www.santogames.cl/pokemon-tcg-flowing-fists-booster-bundle-case-x25-en",
-   "precio": 737,
+   "precio": 734,
    "precio_antes": null,
    "agotado": false,
    "sku": "10-10740-108"
@@ -13,7 +13,7 @@
   "https://www.santogames.cl/pokemon-tcg-mega-evolution-flowing-fists-booster-box-case-x6-en": {
    "nombre": "Pokémon TCG Mega Evolution – Flowing Fists Booster Box Case x6 [EN]",
    "url": "https://www.santogames.cl/pokemon-tcg-mega-evolution-flowing-fists-booster-box-case-x6-en",
-   "precio": 1165,
+   "precio": 1160,
    "precio_antes": null,
    "agotado": false,
    "sku": "10-10728-117"
@@ -21,23 +21,23 @@
   "https://www.santogames.cl/pokemon-flowing-fists-elite-trainer-box-case-x10-en": {
    "nombre": "Pokémon Flowing Fists Elite Trainer Box Case x10 EN",
    "url": "https://www.santogames.cl/pokemon-flowing-fists-elite-trainer-box-case-x10-en",
-   "precio": 611,
-   "precio_antes": 679,
+   "precio": 609,
+   "precio_antes": 676,
    "agotado": false,
    "sku": "PKM-ME07-ETB-EN-CASE10"
   },
   "https://www.santogames.cl/pokemon-tcg-flowing-fists-booster-bundle-espanol": {
    "nombre": "Pokémon TCG: Flowing Fists – Booster Bundle (Español)",
    "url": "https://www.santogames.cl/pokemon-tcg-flowing-fists-booster-bundle-espanol",
-   "precio": 29,
-   "precio_antes": 32,
+   "precio": 28,
+   "precio_antes": 31,
    "agotado": false,
    "sku": "PKM-FLO-BB06-EN"
   },
   "https://www.santogames.cl/pokemon-tcg-flowing-fists-booster-bundle-ingles": {
    "nombre": "Pokémon TCG: Flowing Fists – Booster Bundle (Inglés)",
    "url": "https://www.santogames.cl/pokemon-tcg-flowing-fists-booster-bundle-ingles",
-   "precio": 31,
+   "precio": 30,
    "precio_antes": 35,
    "agotado": false,
    "sku": "PKM-FLO-BB06-EN"
@@ -45,8 +45,8 @@
   "https://www.santogames.cl/pokemon-tcg-flowing-fists-booster-box-espanol": {
    "nombre": "Pokémon TCG: Flowing Fists Booster Box Español",
    "url": "https://www.santogames.cl/pokemon-tcg-flowing-fists-booster-box-espanol",
-   "precio": 184,
-   "precio_antes": 213,
+   "precio": 183,
+   "precio_antes": 212,
    "agotado": false,
    "sku": "POK1010728110-ES"
   },
@@ -54,7 +54,7 @@
    "nombre": "Pokémon TCG: Flowing Fists Booster Box Inglés",
    "url": "https://www.santogames.cl/pokemon-tcg-flowing-fists-booster-box-ingles",
    "precio": 203,
-   "precio_antes": 213,
+   "precio_antes": 212,
    "agotado": false,
    "sku": "POK1010728110"
   },
@@ -78,14 +78,14 @@
    "nombre": "Pokémon Flowing Fists Elite Trainer Box Español",
    "url": "https://www.santogames.cl/pokemon-flowing-fists-elite-trainer-box-espanol",
    "precio": 58,
-   "precio_antes": 63,
+   "precio_antes": 62,
    "agotado": false,
    "sku": "PKM-FLO-ETB-ES"
   },
   "https://www.santogames.cl/pokemon-flowing-fists-elite-trainer-box-ingles": {
    "nombre": "Pokémon Flowing Fists Elite Trainer Box Inglés",
    "url": "https://www.santogames.cl/pokemon-flowing-fists-elite-trainer-box-ingles",
-   "precio": 63,
+   "precio": 62,
    "precio_antes": 67,
    "agotado": false,
    "sku": "PKM-FLO-ETB-EN"
@@ -99,9 +99,9 @@
    "sku": "10-10731-108"
   },
   "https://www.santogames.cl/pokemon-tcg-valentines-box-2027-preventa-proximamente": {
-   "nombre": "Pokémon TCG: Valentine's Box 2027 (PREVENTA PRÓXIMAMENTE)",
+   "nombre": "Pokémon TCG: Valentine's Box 2027",
    "url": "https://www.santogames.cl/pokemon-tcg-valentines-box-2027-preventa-proximamente",
-   "precio": 38,
+   "precio": 33,
    "precio_antes": null,
    "agotado": true,
    "sku": "NDPK10734"
@@ -109,7 +109,7 @@
   "https://www.santogames.cl/pokemon-tcg-mega-rayquaza-ex-premium-tournament-collection-ingles-preventa-proximamente": {
    "nombre": "Pokémon TCG: Mega Rayquaza ex Premium Tournament Collection (INGLÉS) – PREVENTA PRÓXIMAMENTE",
    "url": "https://www.santogames.cl/pokemon-tcg-mega-rayquaza-ex-premium-tournament-collection-ingles-preventa-proximamente",
-   "precio": 63,
+   "precio": 62,
    "precio_antes": null,
    "agotado": true,
    "sku": "NDPK10688"
