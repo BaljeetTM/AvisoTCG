@@ -90,6 +90,14 @@
    "agotado": false,
    "sku": "PKM-FLO-ETB-EN"
   },
+  "https://www.santogames.cl/pokemon-tcg-mega-rayquaza-ex-premium-tournament-collection-ingles-preventa-proximamente": {
+   "nombre": "Pokémon TCG: Mega Rayquaza ex Premium Tournament Collection (INGLÉS)",
+   "url": "https://www.santogames.cl/pokemon-tcg-mega-rayquaza-ex-premium-tournament-collection-ingles-preventa-proximamente",
+   "precio": 62,
+   "precio_antes": null,
+   "agotado": false,
+   "sku": "NDPK10688"
+  },
   "https://www.santogames.cl/pokemon-tcg-pokemon-day-2027-collection": {
    "nombre": "Pokémon TCG – Pokémon Day 2027 Collection",
    "url": "https://www.santogames.cl/pokemon-tcg-pokemon-day-2027-collection",
@@ -105,14 +113,6 @@
    "precio_antes": null,
    "agotado": true,
    "sku": "NDPK10734"
-  },
-  "https://www.santogames.cl/pokemon-tcg-mega-rayquaza-ex-premium-tournament-collection-ingles-preventa-proximamente": {
-   "nombre": "Pokémon TCG: Mega Rayquaza ex Premium Tournament Collection (INGLÉS) – PREVENTA PRÓXIMAMENTE",
-   "url": "https://www.santogames.cl/pokemon-tcg-mega-rayquaza-ex-premium-tournament-collection-ingles-preventa-proximamente",
-   "precio": 62,
-   "precio_antes": null,
-   "agotado": true,
-   "sku": "NDPK10688"
   }
  }
 }
