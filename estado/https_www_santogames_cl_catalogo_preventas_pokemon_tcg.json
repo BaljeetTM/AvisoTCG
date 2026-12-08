@@ -5,7 +5,7 @@
   "https://www.santogames.cl/pokemon-tcg-flowing-fists-booster-bundle-case-x25-en": {
    "nombre": "Pokémon TCG Flowing Fists Booster Bundle Case x25 [EN]",
    "url": "https://www.santogames.cl/pokemon-tcg-flowing-fists-booster-bundle-case-x25-en",
-   "precio": 737,
+   "precio": 738,
    "precio_antes": null,
    "agotado": false,
    "sku": "10-10740-108"
@@ -13,7 +13,7 @@
   "https://www.santogames.cl/pokemon-tcg-mega-evolution-flowing-fists-booster-box-case-x6-en": {
    "nombre": "Pokémon TCG Mega Evolution – Flowing Fists Booster Box Case x6 [EN]",
    "url": "https://www.santogames.cl/pokemon-tcg-mega-evolution-flowing-fists-booster-box-case-x6-en",
-   "precio": 1163,
+   "precio": 1166,
    "precio_antes": null,
    "agotado": false,
    "sku": "10-10728-117"
@@ -21,8 +21,8 @@
   "https://www.santogames.cl/pokemon-flowing-fists-elite-trainer-box-case-x10-en": {
    "nombre": "Pokémon Flowing Fists Elite Trainer Box Case x10 EN",
    "url": "https://www.santogames.cl/pokemon-flowing-fists-elite-trainer-box-case-x10-en",
-   "precio": 611,
-   "precio_antes": 678,
+   "precio": 612,
+   "precio_antes": 680,
    "agotado": false,
    "sku": "PKM-ME07-ETB-EN-CASE10"
   },
@@ -53,7 +53,7 @@
   "https://www.santogames.cl/pokemon-tcg-flowing-fists-booster-box-ingles": {
    "nombre": "Pokémon TCG: Flowing Fists Booster Box Inglés",
    "url": "https://www.santogames.cl/pokemon-tcg-flowing-fists-booster-box-ingles",
-   "precio": 203,
+   "precio": 204,
    "precio_antes": 213,
    "agotado": false,
    "sku": "POK1010728110"
@@ -86,7 +86,7 @@
    "nombre": "Pokémon Flowing Fists Elite Trainer Box Inglés",
    "url": "https://www.santogames.cl/pokemon-flowing-fists-elite-trainer-box-ingles",
    "precio": 63,
-   "precio_antes": 67,
+   "precio_antes": 68,
    "agotado": false,
    "sku": "PKM-FLO-ETB-EN"
   },
@@ -109,7 +109,7 @@
   "https://www.santogames.cl/pokemon-tcg-valentines-box-2027-preventa-proximamente": {
    "nombre": "Pokémon TCG: Valentine's Box 2027",
    "url": "https://www.santogames.cl/pokemon-tcg-valentines-box-2027-preventa-proximamente",
-   "precio": 33,
+   "precio": 34,
    "precio_antes": null,
    "agotado": true,
    "sku": "NDPK10734"
