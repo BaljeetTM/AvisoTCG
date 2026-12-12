@@ -2,6 +2,54 @@
  "url": "https://www.santogames.cl/catalogo/preventas-pokemon-tcg",
  "metodo": "jumpseller",
  "productos": {
+  "https://www.santogames.cl/preventa-ene-2027-30th-celebration-knocked-out-collection": {
+   "nombre": "[PREVENTA ENE 2027] 30th Celebration Knocked Out Collection",
+   "url": "https://www.santogames.cl/preventa-ene-2027-30th-celebration-knocked-out-collection",
+   "precio": 19,
+   "precio_antes": 24,
+   "agotado": false,
+   "sku": "10-10667-101"
+  },
+  "https://www.santogames.cl/preventa-ene-2027-black-bolt-white-flare-unova-poster-eng": {
+   "nombre": "[PREVENTA ENE 2027] Black Bolt & White Flare Unova Poster ENG",
+   "url": "https://www.santogames.cl/preventa-ene-2027-black-bolt-white-flare-unova-poster-eng",
+   "precio": 34,
+   "precio_antes": 38,
+   "agotado": false,
+   "sku": "10-10040-108"
+  },
+  "https://www.santogames.cl/preventa-ene-2027-charizard-ex-special-collection-eng": {
+   "nombre": "[PREVENTA ENE 2027] Charizard ex Special Collection ENG",
+   "url": "https://www.santogames.cl/preventa-ene-2027-charizard-ex-special-collection-eng",
+   "precio": 43,
+   "precio_antes": 48,
+   "agotado": false,
+   "sku": "100-10417"
+  },
+  "https://www.santogames.cl/preventa-ene-2027-white-flare-booster-bundle-ingles": {
+   "nombre": "[PREVENTA ENE 2027] White Flare – Booster Bundle (Inglés)",
+   "url": "https://www.santogames.cl/preventa-ene-2027-white-flare-booster-bundle-ingles",
+   "precio": 43,
+   "precio_antes": 48,
+   "agotado": false,
+   "sku": "10-10035-115"
+  },
+  "https://www.santogames.cl/preventa-ene-2027-prismatic-evolutions-booster-bundle-eng": {
+   "nombre": "[PREVENTA ENE 2027] Prismatic Evolutions Booster Bundle ENG",
+   "url": "https://www.santogames.cl/preventa-ene-2027-prismatic-evolutions-booster-bundle-eng",
+   "precio": 48,
+   "precio_antes": 53,
+   "agotado": false,
+   "sku": "10-10025-101"
+  },
+  "https://www.santogames.cl/preventa-ene-2027-pokemon-tcg-destined-rivals-etb-ingles": {
+   "nombre": "[PREVENTA ENE 2027] Pokémon TCG: Destined Rivals ETB (Inglés)",
+   "url": "https://www.santogames.cl/preventa-ene-2027-pokemon-tcg-destined-rivals-etb-ingles",
+   "precio": 77,
+   "precio_antes": null,
+   "agotado": false,
+   "sku": "100-10652"
+  },
   "https://www.santogames.cl/pokemon-tcg-flowing-fists-booster-bundle-case-x25-en": {
    "nombre": "Pokémon TCG Flowing Fists Booster Bundle Case x25 [EN]",
    "url": "https://www.santogames.cl/pokemon-tcg-flowing-fists-booster-bundle-case-x25-en",
