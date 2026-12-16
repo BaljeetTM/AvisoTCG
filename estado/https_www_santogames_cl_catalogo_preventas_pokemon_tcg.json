@@ -45,7 +45,7 @@
   "https://www.santogames.cl/preventa-ene-2027-pokemon-tcg-destined-rivals-etb-ingles": {
    "nombre": "[PREVENTA ENE 2027] Pokémon TCG: Destined Rivals ETB (Inglés)",
    "url": "https://www.santogames.cl/preventa-ene-2027-pokemon-tcg-destined-rivals-etb-ingles",
-   "precio": 79,
+   "precio": 78,
    "precio_antes": null,
    "agotado": false,
    "sku": "100-10652"
@@ -53,7 +53,7 @@
   "https://www.santogames.cl/pokemon-tcg-flowing-fists-booster-bundle-case-x25-en": {
    "nombre": "Pokémon TCG Flowing Fists Booster Bundle Case x25 [EN]",
    "url": "https://www.santogames.cl/pokemon-tcg-flowing-fists-booster-bundle-case-x25-en",
-   "precio": 752,
+   "precio": 748,
    "precio_antes": null,
    "agotado": false,
    "sku": "10-10740-108"
@@ -61,7 +61,7 @@
   "https://www.santogames.cl/pokemon-tcg-mega-evolution-flowing-fists-booster-box-case-x6-en": {
    "nombre": "Pokémon TCG Mega Evolution – Flowing Fists Booster Box Case x6 [EN]",
    "url": "https://www.santogames.cl/pokemon-tcg-mega-evolution-flowing-fists-booster-box-case-x6-en",
-   "precio": 1187,
+   "precio": 1181,
    "precio_antes": null,
    "agotado": false,
    "sku": "10-10728-117"
@@ -69,8 +69,8 @@
   "https://www.santogames.cl/pokemon-flowing-fists-elite-trainer-box-case-x10-en": {
    "nombre": "Pokémon Flowing Fists Elite Trainer Box Case x10 EN",
    "url": "https://www.santogames.cl/pokemon-flowing-fists-elite-trainer-box-case-x10-en",
-   "precio": 623,
-   "precio_antes": 692,
+   "precio": 620,
+   "precio_antes": 689,
    "agotado": false,
    "sku": "PKM-ME07-ETB-EN-CASE10"
   },
@@ -93,16 +93,16 @@
   "https://www.santogames.cl/pokemon-tcg-flowing-fists-booster-box-espanol": {
    "nombre": "Pokémon TCG: Flowing Fists Booster Box Español",
    "url": "https://www.santogames.cl/pokemon-tcg-flowing-fists-booster-box-espanol",
-   "precio": 188,
-   "precio_antes": 217,
+   "precio": 187,
+   "precio_antes": 216,
    "agotado": false,
    "sku": "POK1010728110-ES"
   },
   "https://www.santogames.cl/pokemon-tcg-flowing-fists-booster-box-ingles": {
    "nombre": "Pokémon TCG: Flowing Fists Booster Box Inglés",
    "url": "https://www.santogames.cl/pokemon-tcg-flowing-fists-booster-box-ingles",
-   "precio": 207,
-   "precio_antes": 217,
+   "precio": 206,
+   "precio_antes": 216,
    "agotado": false,
    "sku": "POK1010728110"
   },
@@ -134,7 +134,7 @@
    "nombre": "Pokémon Flowing Fists Elite Trainer Box Inglés",
    "url": "https://www.santogames.cl/pokemon-flowing-fists-elite-trainer-box-ingles",
    "precio": 64,
-   "precio_antes": 69,
+   "precio_antes": 68,
    "agotado": false,
    "sku": "PKM-FLO-ETB-EN"
   },
