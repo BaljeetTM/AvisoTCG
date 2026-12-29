@@ -14,14 +14,14 @@
    "nombre": "[PREVENTA ENE 2027] Black Bolt & White Flare Unova Poster ENG",
    "url": "https://www.santogames.cl/preventa-ene-2027-black-bolt-white-flare-unova-poster-eng",
    "precio": 34,
-   "precio_antes": 39,
+   "precio_antes": 38,
    "agotado": false,
    "sku": "10-10040-108"
   },
   "https://www.santogames.cl/preventa-ene-2027-charizard-ex-special-collection-eng": {
    "nombre": "[PREVENTA ENE 2027] Charizard ex Special Collection ENG",
    "url": "https://www.santogames.cl/preventa-ene-2027-charizard-ex-special-collection-eng",
-   "precio": 44,
+   "precio": 43,
    "precio_antes": 48,
    "agotado": false,
    "sku": "100-10417"
@@ -29,7 +29,7 @@
   "https://www.santogames.cl/preventa-ene-2027-white-flare-booster-bundle-ingles": {
    "nombre": "[PREVENTA ENE 2027] White Flare – Booster Bundle (Inglés)",
    "url": "https://www.santogames.cl/preventa-ene-2027-white-flare-booster-bundle-ingles",
-   "precio": 44,
+   "precio": 43,
    "precio_antes": 48,
    "agotado": false,
    "sku": "10-10035-115"
@@ -45,7 +45,7 @@
   "https://www.santogames.cl/preventa-ene-2027-pokemon-tcg-destined-rivals-etb-ingles": {
    "nombre": "[PREVENTA ENE 2027] Pokémon TCG: Destined Rivals ETB (Inglés)",
    "url": "https://www.santogames.cl/preventa-ene-2027-pokemon-tcg-destined-rivals-etb-ingles",
-   "precio": 78,
+   "precio": 77,
    "precio_antes": null,
    "agotado": false,
    "sku": "100-10652"
@@ -53,7 +53,7 @@
   "https://www.santogames.cl/pokemon-tcg-flowing-fists-booster-bundle-case-x25-en": {
    "nombre": "Pokémon TCG Flowing Fists Booster Bundle Case x25 [EN]",
    "url": "https://www.santogames.cl/pokemon-tcg-flowing-fists-booster-bundle-case-x25-en",
-   "precio": 743,
+   "precio": 740,
    "precio_antes": null,
    "agotado": false,
    "sku": "10-10740-108"
@@ -61,7 +61,7 @@
   "https://www.santogames.cl/pokemon-tcg-mega-evolution-flowing-fists-booster-box-case-x6-en": {
    "nombre": "Pokémon TCG Mega Evolution – Flowing Fists Booster Box Case x6 [EN]",
    "url": "https://www.santogames.cl/pokemon-tcg-mega-evolution-flowing-fists-booster-box-case-x6-en",
-   "precio": 1174,
+   "precio": 1169,
    "precio_antes": null,
    "agotado": false,
    "sku": "10-10728-117"
@@ -69,8 +69,8 @@
   "https://www.santogames.cl/pokemon-flowing-fists-elite-trainer-box-case-x10-en": {
    "nombre": "Pokémon Flowing Fists Elite Trainer Box Case x10 EN",
    "url": "https://www.santogames.cl/pokemon-flowing-fists-elite-trainer-box-case-x10-en",
-   "precio": 616,
-   "precio_antes": 685,
+   "precio": 614,
+   "precio_antes": 682,
    "agotado": false,
    "sku": "PKM-ME07-ETB-EN-CASE10"
   },
@@ -94,15 +94,15 @@
    "nombre": "Pokémon TCG: Flowing Fists Booster Box Español",
    "url": "https://www.santogames.cl/pokemon-tcg-flowing-fists-booster-box-espanol",
    "precio": 185,
-   "precio_antes": 215,
+   "precio_antes": 214,
    "agotado": false,
    "sku": "POK1010728110-ES"
   },
   "https://www.santogames.cl/pokemon-tcg-flowing-fists-booster-box-ingles": {
    "nombre": "Pokémon TCG: Flowing Fists Booster Box Inglés",
    "url": "https://www.santogames.cl/pokemon-tcg-flowing-fists-booster-box-ingles",
-   "precio": 205,
-   "precio_antes": 215,
+   "precio": 204,
+   "precio_antes": 214,
    "agotado": false,
    "sku": "POK1010728110"
   },
@@ -145,6 +145,14 @@
    "precio_antes": null,
    "agotado": false,
    "sku": "NDPK10688"
+  },
+  "https://www.santogames.cl/pokemon-tcg-unova-heavy-hitters-premium-collection-en": {
+   "nombre": "PREVENTA Pokémon TCG Unova Heavy Hitters Premium [EN]",
+   "url": "https://www.santogames.cl/pokemon-tcg-unova-heavy-hitters-premium-collection-en",
+   "precio": 77,
+   "precio_antes": 87,
+   "agotado": false,
+   "sku": "10-10458-101"
   },
   "https://www.santogames.cl/pokemon-tcg-pokemon-day-2027-collection": {
    "nombre": "Pokémon TCG – Pokémon Day 2027 Collection",
